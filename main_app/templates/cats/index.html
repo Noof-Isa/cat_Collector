@@ -1,6 +1,10 @@
 {% extends 'base.html' %}
 {% load static %}
 
+{% block head %}
+<link rel="stylesheet" href="{% static 'css/cats/cat-index.css' %}">
+{% endblock %}
+
 {% block content %}
 <section class="page-header">
   <h1>Cat List</h1>
