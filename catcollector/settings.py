@@ -76,9 +76,14 @@ WSGI_APPLICATION = 'catcollector.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'catcollector',
+        'NAME': 'catcollector',        # Your database name
+        'USER': 'postgres',            # Your PostgreSQL username
+        'PASSWORD': '19N#36n',   # Your PostgreSQL password
+        'HOST': 'localhost',           # Or '127.0.0.1'
+        'PORT': '5432',                # Default PostgreSQL port
     }
 }
+
 
 
 # Password validation
